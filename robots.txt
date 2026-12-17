@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyber.qingjiaolab.com/sitemap.xml
